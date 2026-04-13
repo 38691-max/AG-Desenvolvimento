@@ -1,7 +1,7 @@
 import * as React from 'react';
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
-// João Victor, Leandro Volpe, Victor Gabriel e Ana Julia
+// João Victor, Leandro Volpe, Victor Gabriel e Ana Clara Cajita
 
 import HomeScreen from './components/HomeScreen';
 import CadastroScreen from './components/CadastroScreen';
